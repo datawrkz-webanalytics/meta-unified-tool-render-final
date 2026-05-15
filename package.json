@@ -1,0 +1,23 @@
+{
+  "name": "meta-unified-tool",
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "install-client": "cd client && npm install",
+    "build": "cd client && npm run build",
+    "render-build": "npm install && npm run install-client && npm run build"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "axios": "^1.9.0",
+    "bottleneck": "^2.19.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.22.1",
+    "p-limit": "^7.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
