@@ -6,7 +6,7 @@ services:
     buildCommand: npm run render-build
     startCommand: npm start
     envVars:
-      - key: ACCESS_TOKEN
+      - key: EAALi38LZBUZBwBRW2j3aEJV3LSPUZA1tajQrvlLyeHW7awdJKZBRI3uBuRnTAL8gF1GGOuOLV5y7QkudQ4W6EKWq0pm1xnSMzHBaYvZCuQmcf1wo9ClRuNuzUTkZB3bWtY6SZAH8LvZBoW8VZAMs8zwnZBfqwCTIcgxMwJEIKmkqhi2U0zHj57SpKZCbe0loMtbGvZBnwTtD
         sync: false
       - key: NODE_ENV
         value: production
